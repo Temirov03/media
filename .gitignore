@@ -1,0 +1,38 @@
+venv/
+node/
+__pycache__/
+db.sqlite3
+mydatabase.db
+.env
+.DS_Store
+media/
+staticfiles/
+#     listen 443 ssl; # managed by Certbot
+#     ssl_certificate /etc/letsencrypt/live/timechat.uz/fullchain.pem; # managed by Certbot
+#     ssl_certificate_key /etc/letsencrypt/live/timechat.uz/privkey.pem; # managed by Certbot
+#     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+#     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+@admin.20035
+
+
+# }
+# server {
+#     if ($host = www.timechat.uz) {
+#         return 301 https://$host$request_uri;
+#     } # managed by Certbot
+
+
+#     if ($host = timechat.uz) {
+#        return 301 https://$host$request_uri;
+#     } # managed by Certbot
+
+
+#     listen 80;
+#     server_name timechat.uz www.timechat.uz;
+#     return 404; # managed by Certbot
+
+
+
+
+# }
